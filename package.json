@@ -1,0 +1,11 @@
+{
+  "name": "air-pilot-target",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Disposable synthetic target for an AIR pilot. No real data.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test"
+  }
+}
