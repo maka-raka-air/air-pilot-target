@@ -4,8 +4,13 @@
   "private": true,
   "description": "Disposable synthetic target for an AIR pilot. No real data.",
   "type": "module",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "test": "node --test"
+  },
+  "devDependencies": {
+    "@air/delivery-core": "https://github.com/maka-raka/air/releases/download/v0.5.0-rc.1/air-delivery-core-0.5.0-rc.1.tgz"
   }
 }

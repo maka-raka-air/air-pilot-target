@@ -1,0 +1,30 @@
+{
+  "protected": [
+    ".github/**",
+    ".claude/**"
+  ],
+  "lenses": {
+    "always": [
+      "code",
+      "tests",
+      "scope"
+    ],
+    "paths": {
+      "**/package.json": [
+        "deps"
+      ],
+      "**/package-lock.json": [
+        "deps"
+      ],
+      "**/migrations/**": [
+        "data"
+      ]
+    },
+    "risk": {
+      "high": [
+        "security"
+      ]
+    }
+  },
+  "reviewRounds": 2
+}
